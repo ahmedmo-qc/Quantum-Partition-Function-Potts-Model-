@@ -1,0 +1,4 @@
+Method,Runtime (seconds)
+Pentagonal Recurrence,0.02
+Hardy–Ramanujan Approx,1.41
+Generating Function (FFT),632.9

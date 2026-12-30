@@ -1,0 +1,89 @@
+(* Content-type: application/vnd.wolfram.cdf.text *)
+
+(*** Wolfram CDF File ***)
+(* http://www.wolfram.com/cdf *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*************************************************************************)
+(*                                                                       *)
+(*                                                                       *)
+(*  This file was created under the Wolfram Enterprise licensing terms.  *)
+(*                                                                       *)
+(*       For additional information concerning CDF licensing see:        *)
+(*                                                                       *)
+(*        www.wolfram.com/cdf/adopting-cdf/licensing-options.html        *)
+(*                                                                       *)
+(*                                                                       *)
+(*                                                                       *)
+(*************************************************************************)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[      1060,         20]
+NotebookDataLength[      2120,         66]
+NotebookOptionsPosition[      2416,         60]
+NotebookOutlinePosition[      2852,         77]
+CellTagsIndexPosition[      2809,         74]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Export", "[", 
+   RowBox[{"\"\<partitions.csv\>\"", ",", 
+    RowBox[{"Table", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"n", ",", 
+        RowBox[{"PartitionsP", "[", "n", "]"}]}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"n", ",", "1", ",", "100000", ",", "50"}], "}"}]}], "]"}], 
+    ",", "\"\<CSV\>\""}], "]"}], "\n"}]], "Input",
+ CellChangeTimes->{{3.961571385300642*^9, 3.961571385300642*^9}},
+ CellLabel->"In[2]:=",ExpressionUUID->"4f88fa87-60ff-0a4e-bdab-ac34160d81a4"],
+
+Cell[BoxData["\<\"partitions.csv\"\>"], "Output",
+ CellChangeTimes->{{3.9615714462672462`*^9, 3.9615714465849285`*^9}},
+ CellLabel->"Out[2]=",ExpressionUUID->"e4a98a63-114c-e14c-9a1c-e8fa649ced56"]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{"SystemOpen", "[", "\"\<partitions.csv\>\"", "]"}]], "Input",
+ NumberMarks->False,
+ CellLabel->"In[3]:=",ExpressionUUID->"f4ebd5ba-0b17-b14d-b6f3-95a8a0d34a06"]
+},
+WindowSize->{1152, 579.6},
+WindowMargins->{{
+  Automatic, -5.399999999999864}, {-5.399999999999977, Automatic}},
+FrontEndVersion->"14.1 for Microsoft Windows (64-bit) (July 16, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"fdc9b77b-6b36-344e-8e6a-edf090a969c8"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[1482, 35, 532, 13, 47, "Input",ExpressionUUID->"4f88fa87-60ff-0a4e-bdab-ac34160d81a4"],
+Cell[2017, 50, 197, 2, 32, "Output",ExpressionUUID->"e4a98a63-114c-e14c-9a1c-e8fa649ced56"]
+}, Open  ]],
+Cell[2229, 55, 183, 3, 28, "Input",ExpressionUUID->"f4ebd5ba-0b17-b14d-b6f3-95a8a0d34a06"]
+}
+]
+*)
+
+(* End of internal cache information *)
+

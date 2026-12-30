@@ -1,0 +1,280 @@
+(* Content-type: application/vnd.wolfram.cdf.text *)
+
+(*** Wolfram CDF File ***)
+(* http://www.wolfram.com/cdf *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*************************************************************************)
+(*                                                                       *)
+(*                                                                       *)
+(*  This file was created under the Wolfram Enterprise licensing terms.  *)
+(*                                                                       *)
+(*       For additional information concerning CDF licensing see:        *)
+(*                                                                       *)
+(*        www.wolfram.com/cdf/adopting-cdf/licensing-options.html        *)
+(*                                                                       *)
+(*                                                                       *)
+(*                                                                       *)
+(*************************************************************************)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[      1060,         20]
+NotebookDataLength[      9061,        257]
+NotebookOptionsPosition[      8652,        241]
+NotebookOutlinePosition[      9057,        257]
+CellTagsIndexPosition[      9014,        254]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", " ", 
+   RowBox[{"::", "Section", "::"}], "*)"}], 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Built", "-", 
+     RowBox[{"in", " ", "Mathematica", " ", "baseline"}]}], "\[LongDash]", 
+    "PartitionsP"}], "*)"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"ClearAll", "[", "pBuilt", "]"}], ";"}], "\n", 
+   RowBox[{
+    RowBox[{"pBuilt", "=", "PartitionsP"}], ";"}], "   ", 
+   RowBox[{"(*", 
+    RowBox[{"alias", " ", "for", " ", "readability"}], "*)"}], "\n", 
+   "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"nList", "=", 
+     RowBox[{"10", "^", 
+      RowBox[{"Range", "[", 
+       RowBox[{"1", ",", "6"}], "]"}]}]}], ";"}], "          ", 
+   RowBox[{"(*", 
+    RowBox[{"10", ",", "100", ",", "\[Ellipsis]", ",", 
+     RowBox[{"1", " ", "000", " ", "000"}]}], "*)"}], "\n", 
+   "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"timings", "=", 
+     RowBox[{"Table", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"n", ",", 
+         RowBox[{"First", "@", 
+          RowBox[{"AbsoluteTiming", "[", 
+           RowBox[{"pBuilt", "[", "n", "]"}], "]"}]}]}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"n", ",", "nList"}], "}"}]}], "]"}]}], ";"}], "\n", 
+   "\[IndentingNewLine]", 
+   RowBox[{"Grid", "[", 
+    RowBox[{
+     RowBox[{"Prepend", "[", 
+      RowBox[{"timings", ",", 
+       RowBox[{"{", 
+        RowBox[{"\"\<n\>\"", ",", "\"\<seconds\>\""}], "}"}]}], "]"}], ",", 
+     RowBox[{"Frame", "->", "All"}]}], "]"}], "\n", "\[IndentingNewLine]", 
+   RowBox[{"Export", "[", 
+    RowBox[{
+    "\"\<mathematica_runtime.csv\>\"", ",", "timings", ",", "\"\<CSV\>\""}], 
+    "]"}], "\n"}]}]], "Input",
+ CellChangeTimes->{{3.962286145066719*^9, 3.962286145066719*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"d8a4fd15-30a4-f645-afa9-a565a4b6b696"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {"\<\"n\"\>", "\<\"seconds\"\>"},
+    {"10", "0.000359`"},
+    {"100", "0.0001016`"},
+    {"1000", "0.1022616`"},
+    {"10000", "0.0257939`"},
+    {"100000", "0.1151537`"},
+    {"1000000", "0.2583635`"}
+   },
+   AutoDelete->False,
+   GridBoxFrame->{"Columns" -> {{True}}, "Rows" -> {{True}}},
+   GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+  "Grid"]], "Output",
+ CellChangeTimes->{3.962286155661848*^9},
+ CellLabel->"Out[5]=",ExpressionUUID->"401a214e-1afa-4747-a369-9bdb6753d712"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"\"\<mathematica_runtime.csv\>\"", 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"(*", " ", 
+   RowBox[{"::", "Section", "::"}], "*)"}], 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Built", "-", 
+     RowBox[{"in", " ", "baseline"}]}], "\[LongDash]", 
+    RowBox[{
+     RowBox[{"Mathematica", "'"}], "s", " ", "PartitionsP"}]}], "*)"}], 
+  RowBox[{
+   RowBox[{"ClearAll", "[", "pBuilt", "]"}], ";"}]}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"pBuilt", "=", "PartitionsP"}], ";"}], "             ", 
+  RowBox[{"(*", 
+   RowBox[{"alias", " ", "for", " ", "readability"}], "*)"}], "\n", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Choose", " ", "the", " ", "exact", " ", "n"}], "-", 
+    RowBox[{"grid", " ", "you", " ", "want"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"nList", "=", 
+    RowBox[{"{", 
+     RowBox[{"10", ",", "100", ",", "500", ",", 
+      RowBox[{"10", "^", "4"}], ",", "50000", ",", "100000"}], "}"}]}], ";"}],
+   "\n", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{"Timing", " ", "loop"}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"timings", "=", 
+    RowBox[{"Table", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"n", ",", 
+        RowBox[{"First", "@", 
+         RowBox[{"AbsoluteTiming", "[", 
+          RowBox[{"pBuilt", "[", "n", "]"}], "]"}]}]}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"n", ",", "nList"}], "}"}]}], "]"}]}], ";"}], "\n", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Pretty", " ", "print", " ", "a", " ", "framed", " ", "grid", " ", "in", 
+    " ", "the", " ", "notebook"}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Grid", "[", 
+   RowBox[{
+    RowBox[{"Prepend", "[", 
+     RowBox[{"timings", ",", 
+      RowBox[{"{", 
+       RowBox[{"\"\<n\>\"", ",", "\"\<seconds\>\""}], "}"}]}], "]"}], ",", 
+    RowBox[{"Frame", "->", "All"}]}], "]"}], "\n", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Export", " ", "to", " ", "CSV", " ", "for", " ", "your", " ", "runtime", 
+    " ", "table"}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{"Export", "[", 
+  RowBox[{
+  "\"\<builtin_partitions_runtime.csv\>\"", ",", "timings", ",", 
+   "\"\<CSV\>\""}], "]"}], "\n"}], "Input",
+ CellChangeTimes->{{3.962289147582945*^9, 3.9622891497793064`*^9}},
+ CellLabel->"In[7]:=",ExpressionUUID->"c7ccd8d0-1c85-bc4e-9c6d-6889aff37c87"],
+
+Cell[BoxData["\<\"mathematica_runtime.csv\"\>"], "Output",
+ CellChangeTimes->{3.962289151447447*^9},
+ CellLabel->"Out[7]=",ExpressionUUID->"55d7bf4f-f06f-3c47-82d0-32751df296cf"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {"\<\"n\"\>", "\<\"seconds\"\>"},
+    {"10", "0.0000363`"},
+    {"100", "0.0000126`"},
+    {"500", "0.0014321`"},
+    {"10000", "0.000582`"},
+    {"50000", "0.1030552`"},
+    {"100000", "9.1`*^-6"}
+   },
+   AutoDelete->False,
+   GridBoxFrame->{"Columns" -> {{True}}, "Rows" -> {{True}}},
+   GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+  "Grid"]], "Output",
+ CellChangeTimes->{3.9622891516062603`*^9},
+ CellLabel->"Out[12]=",ExpressionUUID->"1f5455aa-6e27-f541-8377-6bac72760951"],
+
+Cell[BoxData["\<\"builtin_partitions_runtime.csv\"\>"], "Output",
+ CellChangeTimes->{3.962289151658903*^9},
+ CellLabel->"Out[13]=",ExpressionUUID->"b8cddcfe-9b19-fa4d-8814-d2389034634b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"\n", "\n", "\n", "\[IndentingNewLine]"}]], "Input",
+ CellChangeTimes->{{3.9622919576210594`*^9, 3.9622919576210594`*^9}, {
+  3.9622920654968452`*^9, 3.96229207950519*^9}, {3.9622922351059246`*^9, 
+  3.9622922663738537`*^9}},ExpressionUUID->"572821b6-b1ec-af41-a81f-\
+1b7931e2bc46"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "$RecursionLimit", "reclim", 
+   "\"Recursion depth of \\!\\(\\*RowBox[{\\\"1024\\\"}]\\) exceeded.\"", 2, 
+   26, 4, 17124802938588145626, "Local"},
+  "MessageTemplate"]], "Message", "MSG",
+ CellChangeTimes->{3.9622919597273064`*^9, 3.9622920860029736`*^9},
+ CellLabel->
+  "During evaluation of \
+In[22]:=",ExpressionUUID->"d197203c-739f-f144-8b40-9588fcf87040"],
+
+Cell[BoxData[
+ RowBox[{"Grid", "[", 
+  RowBox[{
+   RowBox[{"TerminatedEvaluation", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\<\"n\"\>", ",", "\<\"seconds\"\>"}], "}"}], 
+     ",", "\<\"RecursionLimit\"\>"}], "]"}], ",", 
+   RowBox[{"Frame", "\[Rule]", "All"}]}], "]"}]], "Output",
+ CellChangeTimes->{3.9622920860029736`*^9},
+ CellLabel->"Out[27]=",ExpressionUUID->"f3966d87-5fb7-6b44-8165-880b8f383467"],
+
+Cell[BoxData["\<\"C:\\\\Users\\\\User\\\\Desktop\\\\bench.pn\\\\Euler\\\\\
+euler_recurrence_runtime.csv\"\>"], "Output",
+ CellChangeTimes->{3.9622920860549088`*^9},
+ CellLabel->"Out[28]=",ExpressionUUID->"ecf585ce-80fb-3f4d-91c9-6c0538b2bf12"]
+}, Open  ]]
+},
+WindowSize->{571.8, 524.4},
+WindowMargins->{{284.4, Automatic}, {12, Automatic}},
+FrontEndVersion->"14.1 for Microsoft Windows (64-bit) (July 16, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"024e2500-9c1d-cd4a-96e3-5969d3fc1e77"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[1482, 35, 1800, 50, 256, "Input",ExpressionUUID->"d8a4fd15-30a4-f645-afa9-a565a4b6b696"],
+Cell[3285, 87, 546, 15, 142, "Output",ExpressionUUID->"401a214e-1afa-4747-a369-9bdb6753d712"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3868, 107, 2448, 68, 389, "Input",ExpressionUUID->"c7ccd8d0-1c85-bc4e-9c6d-6889aff37c87"],
+Cell[6319, 177, 178, 2, 32, "Output",ExpressionUUID->"55d7bf4f-f06f-3c47-82d0-32751df296cf"],
+Cell[6500, 181, 544, 15, 144, "Output",ExpressionUUID->"1f5455aa-6e27-f541-8377-6bac72760951"],
+Cell[7047, 198, 186, 2, 32, "Output",ExpressionUUID->"b8cddcfe-9b19-fa4d-8814-d2389034634b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7270, 205, 305, 5, 104, "Input",ExpressionUUID->"572821b6-b1ec-af41-a81f-1b7931e2bc46"],
+Cell[7578, 212, 394, 9, 26, "Message",ExpressionUUID->"d197203c-739f-f144-8b40-9588fcf87040"],
+Cell[7975, 223, 415, 10, 51, "Output",ExpressionUUID->"f3966d87-5fb7-6b44-8165-880b8f383467"],
+Cell[8393, 235, 243, 3, 51, "Output",ExpressionUUID->"ecf585ce-80fb-3f4d-91c9-6c0538b2bf12"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

@@ -1,0 +1,29 @@
+Method,Slope,r_value
+C++ FFT,2.036,1.0
+C++ Hardy,0.0,
+C++ using FLINT built in pn,0.5,1.0
+Euler C++,1.344,0.997
+Euler Maple,1.599,0.998
+Euler Mathematica,1.477,0.986
+Euler Python,1.514,0.999
+Euler Sage,1.201,0.999
+Hardy Sage,0.097,0.953
+Maple FFT,3.189,0.999
+Maple Hardy,-0.179,-0.606
+Maple Rademchaer,-0.188,-0.986
+Mathematica FFT,2.249,0.999
+Mathematica Hardy,0.237,0.999
+Mathematica builtin_partitions_runtime,-0.921,-0.233
+Python Hardy,-0.08,-0.448
+Python p(n),0.12,0.816
+Rademacher C++,0.098,0.991
+Rademacher Mathematica,-0.169,-0.92
+Rademacher Python,-0.145,-1.0
+Rademacher Sage,0.114,0.687
+Sage,0.456,0.455
+Sage FFT,0.787,0.919
+euler_iter_runtime,1.734,0.999
+hr_runtime,0.099,0.994
+mathematica_runtime,0.5,0.985
+partition_benchmark_maple,0.884,1.0
+rad_runtime,1.448,1.0

@@ -1,0 +1,121 @@
+(* Content-type: application/vnd.wolfram.cdf.text *)
+
+(*** Wolfram CDF File ***)
+(* http://www.wolfram.com/cdf *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*************************************************************************)
+(*                                                                       *)
+(*                                                                       *)
+(*  This file was created under the Wolfram Enterprise licensing terms.  *)
+(*                                                                       *)
+(*       For additional information concerning CDF licensing see:        *)
+(*                                                                       *)
+(*        www.wolfram.com/cdf/adopting-cdf/licensing-options.html        *)
+(*                                                                       *)
+(*                                                                       *)
+(*                                                                       *)
+(*************************************************************************)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[      1060,         20]
+NotebookDataLength[      2971,         98]
+NotebookOptionsPosition[      3372,         94]
+NotebookOutlinePosition[      3792,        110]
+CellTagsIndexPosition[      3749,        107]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"TableForm", "[", 
+   RowBox[{
+    RowBox[{"Table", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"n", ",", 
+        RowBox[{"First", "@", 
+         RowBox[{"AbsoluteTiming", "[", 
+          RowBox[{"PartitionsP", "[", "n", "]"}], "]"}]}]}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"n", ",", 
+        RowBox[{"{", 
+         RowBox[{"100", ",", "200", ",", "300", ",", "400", ",", "500"}], 
+         "}"}]}], "}"}]}], "]"}], ",", 
+    RowBox[{"TableHeadings", "->", 
+     RowBox[{"{", 
+      RowBox[{"None", ",", 
+       RowBox[{"{", 
+        RowBox[{"\"\<n\>\"", ",", "\"\<Mathematica Runtime (s)\>\""}], 
+        "}"}]}], "}"}]}]}], "]"}], "\n"}]], "Input",
+ CellChangeTimes->{{3.961832560463787*^9, 3.961832560463787*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"851e1de1-325f-0041-9e3b-5c7634582c72"],
+
+Cell[BoxData[
+ TagBox[
+  TagBox[GridBox[{
+     {
+      TagBox["\<\"n\"\>",
+       HoldForm], 
+      TagBox["\<\"Mathematica Runtime (s)\"\>",
+       HoldForm]},
+     {"100", "0.0003755`"},
+     {"200", "0.0002538`"},
+     {"300", "0.0000764`"},
+     {"400", "0.0002755`"},
+     {"500", "0.0051213`"}
+    },
+    GridBoxAlignment->{"Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+    GridBoxDividers->{
+     "Columns" -> {{False}}, "Rows" -> {False, True, {False}, False}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[2.0999999999999996`]}, 
+        Offset[0.27999999999999997`]}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}}],
+   {None, OutputFormsDump`HeadedColumns}],
+  Function[BoxForm`e$, 
+   TableForm[
+   BoxForm`e$, 
+    TableHeadings -> {None, {"n", "Mathematica Runtime (s)"}}]]]], "Output",
+ CellChangeTimes->{3.961832562493799*^9},
+ CellLabel->
+  "Out[1]//TableForm=",ExpressionUUID->"6d3abebc-42be-3845-a499-3869a49c33ee"]
+}, Open  ]]
+},
+WindowSize->{572.4, 525},
+WindowMargins->{{115.8, Automatic}, {16.800000000000068`, Automatic}},
+FrontEndVersion->"14.1 for Microsoft Windows (64-bit) (July 16, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"da628042-c4ec-2246-a5a3-ae5b66c727a0"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[1482, 35, 853, 23, 85, "Input",ExpressionUUID->"851e1de1-325f-0041-9e3b-5c7634582c72"],
+Cell[2338, 60, 1018, 31, 127, "Output",ExpressionUUID->"6d3abebc-42be-3845-a499-3869a49c33ee"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
